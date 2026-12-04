@@ -1,0 +1,13 @@
+{
+  "name": "greytechio_zh",
+  "version": "1.0.0",
+  "title": "GreyTechIO 简体中文汉化",
+  "author": "Deepseek",
+  "homepage": "https://github.com/Kiwi233/Translation-of-GTNH",
+  "description": "Gregtorio Continued 与 ME Network 的简体中文汉化。仅含本地化文件，需配合原模组使用；材料译名对齐 GTNH 官方译名。",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "gregtorio-continued >= 0.5.16",
+    "me-network >= 0.7.5"
+  ]
+}
