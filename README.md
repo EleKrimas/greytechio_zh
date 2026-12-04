@@ -28,12 +28,6 @@ Gregtorio Continued 与 ME Network 的简体中文汉化模组（Factorio 2.1）
 - 材料各形态统一按锭名（无尽锭 → 无尽板/齿轮/环）。
 - 占位符、颜色标记、换行符原样保留。
 
-## 已知限制
-
-以下文本硬编码在原模组 Lua 中，纯汉化模组无法覆盖，需上游改用 locale key：
-
-- Gregtorio `data-final-fixes.lua`：删除配方的原因说明
-- ME Network：2 处 `game.print` 消息
 
 ## 许可
 
