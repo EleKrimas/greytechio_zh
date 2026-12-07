@@ -1,7 +1,7 @@
 # greytechio_zh
 
 Gregtorio Continued 与 ME Network 的简体中文汉化模组（Factorio 2.1）。
-基于gt0.5.16和me0.7.5版本制作
+基于 GT 0.5.17 和 ME 0.7.8 版本制作
 
 ## 安装
 
