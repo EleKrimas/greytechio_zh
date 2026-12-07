@@ -6,20 +6,20 @@ Gregtorio Continued 与 ME Network 的简体中文汉化模组（Factorio 2.1）
 
 下载发行版 zip，放入 `mods` 目录。需先安装：
 
-- [Gregtorio Continued](https://mods.factorio.com/mod/gregtorio-continued) >= 0.5.16
-- [ME Network](https://mods.factorio.com/mod/me-network) >= 0.7.5
+- [Gregtorio Continued](https://mods.factorio.com/mod/gregtorio-continued) >= 0.5.17
+- [ME Network](https://mods.factorio.com/mod/me-network) >= 0.7.8
 
 游戏语言设为简体中文即可生效。
 
 ## 覆盖范围
 
-14137 个键，三个文件：
+14140 个键，三个文件：
 
 | 文件 | 键数 | 内容 |
 |---|---:|---|
-| `fork.cfg` | 10167 | 实体/物品/配方/科技/设置/提示 |
+| `fork.cfg` | 10169 | 实体/物品/配方/科技/设置/提示 |
 | `locale.cfg` | 2553 | 配方/物品/流体/实体/科技 |
-| `me-network.cfg` | 1417 | ME 网络 GUI/设置/终端 |
+| `me-network.cfg` | 1418 | ME 网络 GUI/设置/终端 |
 
 ## 译法
 
