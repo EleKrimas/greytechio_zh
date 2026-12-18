@@ -1,13 +1,13 @@
 {
   "name": "gtio_cn",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "title": "GreyTechIO 简体中文汉化",
   "author": "EleKrimas, DeepSeek",
   "homepage": "https://github.com/EleKrimas/greytechio_zh",
-  "description": "Gregtorio Continued 与 ME Network 的简体中文汉化，更新至 Gregtorio Continued 0.5.19 / ME Network 0.7.10。仅含本地化文件。",
+  "description": "Gregtorio Continued 与 ME Network 的简体中文汉化，更新至 Gregtorio Continued 0.5.20 / ME Network 0.7.11。仅含本地化文件。",
   "factorio_version": "2.1",
   "dependencies": [
-    "gregtorio-continued >= 0.5.19",
-    "me-network >= 0.7.10"
+    "gregtorio-continued >= 0.5.20",
+    "me-network >= 0.7.11"
   ]
 }
