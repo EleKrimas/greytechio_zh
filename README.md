@@ -34,7 +34,6 @@ Gregtorio Continued 与 ME Network 的简体中文汉化模组（Factorio 2.1）
 
 本地化文件遵循原模组许可。Gregtorio Continued 与 ME Network 版权归 Damien Reave、rykon_ 所有。
 
+## 1.0.5
 
-## 本工作区构建说明
-
-本目录为从 GitHub 恢复后核对上游 0.5.20 / 0.7.11 得到的构建。三份 locale 按最新英文源检查键完整，但仍有英文机器族标签和占位符值，以及部分复杂材料专名需要人工润色；覆盖统计不等同于全人工审校。
+使用6.3a重新审核并修复大量翻译文本。
