@@ -52,6 +52,10 @@
 
 本地化文件遵循原模组许可。Gregtorio Continued 与 ME Network 版权归 Damien Reave、rykon_ 所有。
 
+## 1.0.6
+
+新增发电机电路控制和 ME 合成任务筛选的 19 条简体中文翻译。
+
 ## 1.0.5
 
 使用6.3a重新审核并修复大量翻译文本。
