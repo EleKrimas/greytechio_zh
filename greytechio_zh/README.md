@@ -1,34 +1,52 @@
-# greytechio_zh
+# Gregtorio 简体中文汉化
 
-Gregtorio Continued 与 ME Network 的简体中文汉化模组（Factorio 2.1）。
-基于 GT 0.5.20 和 ME 0.7.11 版本制作
+为 **Gregtorio Continued** 及其附属模组 **ME Network** 提供简体中文本地化，让熟悉格雷科技的玩家在异星工厂中也能使用熟悉的中文术语。
 
-## 安装
+## 汉化内容
 
-下载发行版 zip，放入 `mods` 目录。需先安装：
+- 物品、流体、矿物及各种材料
+- 单方块机器与多方块机器
+- 合成配方与工业生产流程
+- 科技树及科技描述
+- ME 网络、自动合成及交互界面
+- 模组设置、操作提示与游戏内教程
 
-- [Gregtorio Continued](https://mods.factorio.com/mod/gregtorio-continued) >= 0.5.20
-- [ME Network](https://mods.factorio.com/mod/me-network) >= 0.7.11
+目前收录超过 **14,000 条**本地化文本。
 
-游戏语言设为简体中文即可生效。
+## 汉化标准
 
-## 覆盖范围
+主要参考以下项目，尽可能保持与 GTNH 社区常用译名一致。
 
-14288 个键，三个文件：
+- [GTNH 中文汉化项目（Kiwi233）](https://github.com/Kiwi233/Translation-of-GTNH)
+- [GTNH 中文维基](https://gtnh.huijiwiki.com/)
 
-| 文件 | 键数 | 内容 |
-|---|---:|---|
-| `fork.cfg` | 10298 | 实体/物品/配方/科技/设置/提示 |
-| `locale.cfg` | 2553 | 配方/物品/流体/实体/科技 |
-| `me-network.cfg` | 1437 | ME 网络 GUI/设置/终端 |
+保留 LV、MV、HV、EV、IV、LuV、ZPM、UV 等电压等级缩写，统一机器、材料及相关衍生物品的译名。
 
-## 译法
+## 安装说明
 
-- 术语与材料名对齐 [GTNH 汉化](https://github.com/Kiwi233/Translation-of-GTNH)，如 Ruridit=钌铱合金、Naquadria=超能硅岩。
-- 电压等级用英文缩写（LV/MV/HV/EV/IV/LuV/ZPM/UV/UHV/UEV/UIV/UMV/UXV/MAX）。
-- 材料各形态统一按锭名（无尽锭 → 无尽板/齿轮/环）。
-- 占位符、颜色标记、换行符原样保留。
+需要同时安装并启用以下两个模组：
 
+- [Gregtorio Continued](https://mods.factorio.com/mod/gregtorio-continued)
+- [ME Network](https://mods.factorio.com/mod/me-network)
+
+安装本汉化包后，将游戏语言设置为简体中文即可生效。
+
+本模组仅包含本地化内容，不修改游戏机制、配方或数值。
+
+## 更新与反馈
+
+本项目持续跟进上游模组更新，并对已有译文进行修订和优化。
+
+如果发现漏译、错译、术语不统一或文本显示异常，欢迎通过门户 Discussion 或 GitHub Issues 反馈，建议附上游戏截图及模组版本。
+
+- [GitHub 项目仓库](https://github.com/EleKrimas/greytechio_zh)
+- [提交翻译问题](https://github.com/EleKrimas/greytechio_zh/issues)
+
+## 致谢
+
+感谢 Gregtorio Continued、ME Network 原作者及 GTNH 中文汉化社区的贡献。
+
+本项目为非官方简体中文汉化。
 
 ## 许可
 
