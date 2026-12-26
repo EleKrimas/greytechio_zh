@@ -1,13 +1,13 @@
 {
   "name": "gtio_cn",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "title": "Gregtorio Continued & ME Network 简体中文汉化",
   "author": "EleKrimas, DeepSeek",
   "homepage": "https://github.com/EleKrimas/greytechio_zh",
   "description": "Gregtorio Continued 与 ME Network 的简体中文汉化包，涵盖物品、机器、配方、科技及交互界面等内容。术语参考 GTNH 中文汉化与中文维基，持续跟进上游更新。",
   "factorio_version": "2.1",
   "dependencies": [
-    "gregtorio-continued >= 0.5.21",
-    "me-network >= 0.7.13"
+    "gregtorio-continued >= 0.6.0",
+    "me-network >= 0.7.14"
   ]
 }
