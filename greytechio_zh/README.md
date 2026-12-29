@@ -52,6 +52,12 @@
 
 本地化文件遵循原模组许可。Gregtorio Continued 与 ME Network 版权归 Damien Reave、rykon_ 所有。
 
+## 1.0.8
+
+- 同步 Gregtorio Continued 0.6.1 和 ME Network 0.7.15，新增 130 条简体中文翻译。
+- 补充机械装甲、喷气背包、星球地貌，以及 ME 全品质样板、合成任务和定量维持器界面的翻译。
+- 调整矿脉提示的换行，适配铜导线的新键名。
+
 ## 1.0.7
 
 - 同步 Gregtorio Continued 0.6.0 和 ME Network 0.7.14，新增 126 条简体中文翻译。
